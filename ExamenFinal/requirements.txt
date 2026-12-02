@@ -1,0 +1,5 @@
+# Dependencias del notebook (en Databricks ya vienen instaladas; sirven para reproducirlo en local)
+pyspark>=3.5
+requests>=2.31
+pandas>=2.0
+matplotlib>=3.8
