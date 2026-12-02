@@ -1,0 +1,12 @@
+posicion,categoria,fuente,reportes,pct_del_total,mediana_dias,prom_dias_sin_atipicos
+1,Árbol dañado,Árboles,30089,27.14,4.97,11.05
+2,Mantenimiento o instalaciones,Parques,24052,21.7,12.09,21.23
+3,Árbol o ramas crecidas,Árboles,19090,17.22,14.12,24.55
+4,Árbol muerto o muriendo,Árboles,10473,9.45,26.95,44.33
+5,"Raíces, drenaje o banqueta",Árboles,10446,9.42,92.22,117.17
+6,Animal en un parque,Parques,5416,4.89,0.06,0.07
+7,Daño ilegal a árbol,Árboles,5384,4.86,14.05,26.02
+8,Violación de reglas del parque,Parques,3975,3.59,0.04,0.05
+9,Restos de madera,Árboles,896,0.81,6.24,18.43
+10,Solicitud de árbol nuevo,Árboles,785,0.71,6.83,20.98
+11,Tocón arrancado,Árboles,249,0.22,6.03,23.39
