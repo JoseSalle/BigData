@@ -30,6 +30,15 @@ Periodo: registros con `created_date` del 01/01/2025 al 31/12/2025.
 3. Principales categorías
 4. Comparación parques frente a árboles
 
+## Dashboard
+
+- Tableau Public: https://public.tableau.com/app/profile/sss.sss7207/viz/CalidaddelespacioverdeNYC2025/Dashboard1
+- Libro de Tableau: `dashboard/CalidadEspacioVerde_NYC2025.twbx` · Captura: `dashboard/dashboard.png`
+- Construido con `data/tableau/hechos_incidencias.csv`. Filtros de fuente, borough y mes aplicados a las 4 gráficas; al hacer clic en un borough se filtra todo el dashboard.
+- El filtro de borough excluye por defecto los 37 reportes sin borough especificado (110,818 de 110,855).
+
+![Dashboard](dashboard/dashboard.png)
+
 ## Arquitectura
 
 API de NYC Open Data → Databricks (Unity Catalog: capas Bronze, Silver y Gold en tablas Delta; PySpark y SQL) → CSV exportados → Tableau.
