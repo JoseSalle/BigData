@@ -8,7 +8,7 @@ Proyecto del 3er parcial · Tópicos de Big Data · Grupo 512 · Ago–Dic 2026
 | Nombre | Matrícula | Rol |
 |---|---|---|
 | José Alberto Vargas Chavez | 81668 | Presentación, dashboard y repositorio |
-| [Nombre del compañero/a] | [Matrícula] | Notebook en Databricks |
+| César Alberto Cázares Chaván | 82196 | Notebook en Databricks |
 
 ## Problema
 
@@ -50,5 +50,6 @@ ExamenFinal/
 
 1. En Databricks, clonar este repositorio como carpeta Git (*Workspace → Create → Git folder*).
 2. Abrir `ExamenFinal/notebooks/` y ejecutar el notebook completo (*Run all*).
-3. Los CSV para Tableau quedan en `ExamenFinal/data/tableau/`.
-4. Abrir `ExamenFinal/dashboard/` en Tableau Public o Tableau Desktop.
+3. Si el cómputo no tiene salida a internet (Databricks Free Edition), el notebook usa el plan B: subir los 24 CSV mensuales de la API (`parques_2025_MM.csv` y `arboles_2025_MM.csv`, descargados con el código de la sección 4) a la raíz del volumen `/Volumes/espacio_verde_nyc/bronze/archivos_origen/` (*Catalog → Upload to this volume*) y volver a ejecutar *Run all*. El volumen lo crea el propio notebook en la sección 3.
+4. Los CSV para Tableau quedan en `ExamenFinal/data/tableau/`.
+5. Abrir `ExamenFinal/dashboard/` en Tableau Public o Tableau Desktop.
